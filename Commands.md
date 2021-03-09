@@ -1,5 +1,11 @@
 ## Available Commands:
 
+### Table of Contents:
+- [Basic Commands](#basic-commands)  
+- [Customize Settings](#customize-settings) 
+- [More Info](#more-info)
+- [Fun Features](#fun-features)
+ 
 ### Basic Commands:
 `start` - Begin the timer from start of work period
 
@@ -11,15 +17,16 @@
 
 `resume` - Continue from where you left off
 
-`mute` - Mute the alarm between every interval.
-
-`unmute` - Default setting: Alarm rings between each interval.
-
 `clear` - Clear the terminal
 
 `quit` - Quit the program
 
 ### Customize Settings:
+
+`mute` - Mute the alarm between every interval.
+
+`unmute` - Default setting: Alarm rings between each interval.
+
 `set work [number of mins]` - Change length of work period
 
 `set break [number of mins]` - Change length of break period
