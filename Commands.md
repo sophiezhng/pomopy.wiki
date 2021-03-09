@@ -1,11 +1,9 @@
-## Available Commands:
-
 ### Table of Contents:
 - [Basic Commands](#basic-commands)  
 - [Customize Settings](#customize-settings) 
 - [More Info](#more-info)
 - [Fun Features](#fun-features)
- 
+
 ### Basic Commands:
 `start` - Begin the timer from start of work period
 
