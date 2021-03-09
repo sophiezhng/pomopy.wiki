@@ -1,1 +1,3 @@
-Welcome to the pomopy wiki!
+Welcome to the Pomopy wiki! 🍅
+
+Here lives the documentation for Pomopy.
