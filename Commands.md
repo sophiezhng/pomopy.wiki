@@ -4,6 +4,12 @@
 - [More Info](#more-info)
 - [Fun Features](#fun-features)
 
+After starting the program using:
+
+```bash
+pomopy
+```
+
 ### Basic Commands:
 `start` - Begin the timer from start of work period
 
