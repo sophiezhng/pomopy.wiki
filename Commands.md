@@ -1,5 +1,4 @@
 ## Available Commands:
-Make sure your volume is unmuted to hear when the timer goes off!
 
 ### Basic Commands:
 `start` - Begin the timer from start of work period
