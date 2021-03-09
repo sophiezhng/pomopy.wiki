@@ -21,9 +21,9 @@
 
 ### Customize Settings:
 
-`mute` - Mute the alarm between every interval.
+`mute` - Mute the alarm between every interval
 
-`unmute` - Default setting: Alarm rings between each interval.
+`unmute` - Default setting: Alarm rings between each interval
 
 `set work [number of mins]` - Change length of work period
 
