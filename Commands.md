@@ -7,7 +7,7 @@
 ### Basic Commands:
 `start` - Begin the timer from start of work period
 
-`stop` - End Pomodoro timer
+`stop` or `end` - End Pomodoro timer
 
 `remaining` - Remaining time left until next interval
 
